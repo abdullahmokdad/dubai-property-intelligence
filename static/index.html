@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dubai Property Intelligence</title><meta name="description" content="Market intelligence from Dubai Land Department real estate transactions.">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/vendor/maplibre-gl.css">
+</head>
+<body>
+<aside class="sidebar" id="side">
+  <a class="brand" href="#home"><span class="brandmark"><i></i><i></i><i></i></span><span><strong> DUBAI</strong><small>PROPERTY INTELLIGENCE</small></span></a>
+  <div class="navlabel">WORKSPACE</div>
+  <nav id="nav">
+  <button data-page="home"><span>⌂</span> Project home</button>
+  <button data-page="overview"><span>▦</span> Market overview</button>
+  <button data-page="trends"><span>⌁</span> Market trends</button>
+  <button data-page="areas"><span>◫</span> Community explorer</button>
+  <button data-page="map"><span>◈</span> 3D market map <em>3D</em></button>
+  <button data-page="transactions"><span>☷</span> Transactions</button>
+  <div class="navlabel">ADVANCED ANALYTICS</div>
+  <button data-page="forecast"><span>⌁</span> Forecasts</button>
+  <button data-page="valuation"><span>◉</span> Price estimator</button>
+  <button data-page="analyst"><span>✧</span> Data analyst</button>
+  <div class="navlabel">SYSTEM</div>
+  <button data-page="quality"><span>✓</span> Data quality</button>
+  </nav>
+  <div class="sidefoot"><div class="source"><span class="pulse"></span><div><b>Official DLD data</b><small id="source-date">Checking source…</small></div></div><p>Independent portfolio project<br>Abdullah Al Mokdad</p></div>
+</aside>
+<div class="shell">
+<header><div class="header-left"><button class="mobile-toggle" id="menu" aria-label="Toggle menu">☰</button><span class="crumb">Intelligence workspace</span><span class="slash">/</span><span id="crumb">Overview</span></div><div class="header-right"><span class="live"><i></i><span id="status-text">Connecting</span></span><button id="theme" class="iconbtn" aria-label="Toggle theme">☼</button><a class="iconbtn" href="/docs" title="API documentation">API</a></div></header>
+<main>
+<section class="heading"><div><p class="eyebrow" id="eyebrow">MARKET INTELLIGENCE</p><h1 id="title">Market overview</h1><p id="subtitle">Dubai real estate transactions, examined through official records.</p></div><button class="button secondary" id="export">↓ Export CSV</button></section>
+<section class="filters" id="filters">
+<div class="filter"><label for="start">From</label><input type="date" id="start" value="2022-01-01"></div>
+<div class="filter"><label for="end">To</label><input type="date" id="end"></div>
+<div class="filter grow"><label for="area">Community</label><select id="area"><option value="">All communities</option></select></div>
+<div class="filter"><label for="property_type">Property type</label><select id="property_type"><option value="">All types</option></select></div>
+<div class="filter"><label for="registration">Registration</label><select id="registration"><option value="">All registrations</option></select></div>
+<div class="filter"><label for="kind">Transaction class</label><select id="kind"><option value="Sale">Sales</option><option value="Mortgage">Mortgages</option><option value="Gift / Grant">Gifts</option><option value="All">All classes</option></select></div>
+<button id="reset" class="iconbtn" title="Reset filters" aria-label="Reset filters">↺</button>
+</section>
+<div id="content" aria-live="polite"><div class="loading"><div class="spinner"></div> Connecting to warehouse</div></div>
+<footer>Independent analytical project · Data: Dubai Land Department · Community boundaries: Dubai Municipality via open GIS repository <a href="https://data.dubai/en/l/470061" target="_blank" rel="noopener">Source ↗</a></footer>
+</main>
+</div>
+<div id="tooltip" class="tooltip" hidden></div>
+<script src="/static/story.js" defer></script>
+<script src="/static/app.js" defer></script>
+</body></html>

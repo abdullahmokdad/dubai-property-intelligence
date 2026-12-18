@@ -1,0 +1,6 @@
+{
+  "name": "dubai-property-intelligence",
+  "private": true,
+  "scripts": { "setup-assets": "node scripts/setup_assets.mjs" },
+  "dependencies": { "cesium": "1.148.1", "maplibre-gl": "6.22.0" }
+}
